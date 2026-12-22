@@ -1,0 +1,33 @@
+name: Update
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: install what changed, then publish it
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+        run: |
+          changed=$(git diff --name-only Formula)
+          [ -n "$changed" ] || exit 0
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Update to the latest releases"
+          brew tap abdelrahmanwesamgad/tap "$GITHUB_WORKSPACE"
+          for f in $changed; do
+            t="abdelrahmanwesamgad/tap/$(basename "$f" .rb)"
+            brew install "$t"
+            brew test "$t"
+          done
+          git push

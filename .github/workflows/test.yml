@@ -1,0 +1,31 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: install and test every tool from this commit
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+        run: |
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv 2>/dev/null || brew shellenv)"
+          git checkout -q -B main
+          brew tap abdelrahmanwesamgad/tap "$GITHUB_WORKSPACE"
+          for f in Formula/*.rb; do
+            t="abdelrahmanwesamgad/tap/$(basename "$f" .rb)"
+            brew install "$t"
+            brew test "$t"
+          done
