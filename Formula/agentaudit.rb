@@ -1,24 +1,24 @@
 class Agentaudit < Formula
   desc "Check a repo for hidden auto-run tasks, hooks and risky agent settings"
   homepage "https://github.com/abdelrahmanwesamgad/agentaudit"
-  version "0.1.22"
+  version "0.1.25"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/abdelrahmanwesamgad/agentaudit/releases/download/v0.1.22/agentaudit-aarch64-apple-darwin.tar.gz"
-      sha256 "f928dbbd8891366ad8ea55b6ee8236b88345530b08c6e2c91942f7e84e4dac67"
+      url "https://github.com/abdelrahmanwesamgad/agentaudit/releases/download/v0.1.25/agentaudit-aarch64-apple-darwin.tar.gz"
+      sha256 "4d546e96a4730df58a5eeeef32b803cea53afca40e336e9724900304a908d5bb"
     end
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/agentaudit/releases/download/v0.1.22/agentaudit-x86_64-apple-darwin.tar.gz"
-      sha256 "8b33726ce49b45399c7f68bd991203b4fbd067f0959b7d54cf8e1948d49e26ca"
+      url "https://github.com/abdelrahmanwesamgad/agentaudit/releases/download/v0.1.25/agentaudit-x86_64-apple-darwin.tar.gz"
+      sha256 "9ae9fb965ced9a4d372a4a133989925780b41f96b909ee4e06576cd2d9e4861b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/agentaudit/releases/download/v0.1.22/agentaudit-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c47ef9ec36e6575302b20925605e89cac22963d4915a1e623f721d538bb7efcc"
+      url "https://github.com/abdelrahmanwesamgad/agentaudit/releases/download/v0.1.25/agentaudit-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "370853a58a4f2b47f720ed1da5ea968172e45cf44e7a7cb62049cebc93fcfd91"
     end
     depends_on arch: :x86_64
   end

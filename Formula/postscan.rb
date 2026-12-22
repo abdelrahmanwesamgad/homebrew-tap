@@ -1,24 +1,24 @@
 class Postscan < Formula
   desc "Find dangerous npm install scripts before you approve them"
   homepage "https://github.com/abdelrahmanwesamgad/postscan"
-  version "0.1.19"
+  version "0.1.22"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/abdelrahmanwesamgad/postscan/releases/download/v0.1.19/postscan-aarch64-apple-darwin.tar.gz"
-      sha256 "ac51761d2d230a201dd38ad0ff5c6f27b7d4851739918f7d2dce25d1341b40ec"
+      url "https://github.com/abdelrahmanwesamgad/postscan/releases/download/v0.1.22/postscan-aarch64-apple-darwin.tar.gz"
+      sha256 "df2b393997870bb8211f8099455bf2ee20c55a3c5ccace5b2b573a8966a8b485"
     end
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/postscan/releases/download/v0.1.19/postscan-x86_64-apple-darwin.tar.gz"
-      sha256 "f7297263844751bb67bd088a17de6952216317e27c356597b09f2c1c44df2ed6"
+      url "https://github.com/abdelrahmanwesamgad/postscan/releases/download/v0.1.22/postscan-x86_64-apple-darwin.tar.gz"
+      sha256 "b42efae0defb07e87d5114c44fff7089e9d4c9e95da938ff07b97c55d2711297"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/postscan/releases/download/v0.1.19/postscan-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "83590f34b0020554f02d53d9c57f7f47506532041a8bbcec30a9d7f2acde5161"
+      url "https://github.com/abdelrahmanwesamgad/postscan/releases/download/v0.1.22/postscan-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8d89d0b92d506a72d846af750d6afe34120c4481151900e14cb7ab4eba8eea5e"
     end
     depends_on arch: :x86_64
   end
