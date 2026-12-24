@@ -1,24 +1,24 @@
 class Scrubrun < Formula
   desc "Keep your API keys out of your AI agent's chat"
   homepage "https://github.com/abdelrahmanwesamgad/scrubrun"
-  version "0.1.11"
-  license "MIT"
+  version "0.1.12"
+  license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/abdelrahmanwesamgad/scrubrun/releases/download/v0.1.11/scrubrun-aarch64-apple-darwin.tar.gz"
-      sha256 "88f3f66ec28158dec754637e65b6140fc67addde2c62e151bdb5136525905b89"
+      url "https://github.com/abdelrahmanwesamgad/scrubrun/releases/download/v0.1.12/scrubrun-aarch64-apple-darwin.tar.gz"
+      sha256 "205e08692f160e78b0dbba021b33db8a8d7bb040e8a3459b90db9977b2c2a89e"
     end
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/scrubrun/releases/download/v0.1.11/scrubrun-x86_64-apple-darwin.tar.gz"
-      sha256 "e2f6d66a618363da7355eb0156d8217e6b10d80a14588926dc65ef3ad8fe5596"
+      url "https://github.com/abdelrahmanwesamgad/scrubrun/releases/download/v0.1.12/scrubrun-x86_64-apple-darwin.tar.gz"
+      sha256 "37f581c60c2c457bcf6202a5dfea67fec317b51834bc64b4ad4ebc212cdd1095"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/scrubrun/releases/download/v0.1.11/scrubrun-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "40077daaa65fc1d2c3edf4b9f7d1dd6f516210f8170239ac9145ef331b22b97f"
+      url "https://github.com/abdelrahmanwesamgad/scrubrun/releases/download/v0.1.12/scrubrun-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "11d3c2544d86cd0b587dd7c1d158afa3d0a25e7409fa4e86f3f9e351965d5b25"
     end
     depends_on arch: :x86_64
   end
