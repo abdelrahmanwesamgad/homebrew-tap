@@ -27,6 +27,9 @@ for tool, desc in TOOLS.items():
     base = f"https://github.com/{OWNER}/{tool}/releases/download/{tag}/{tool}"
     url = {t: f"{base}-{t}.tar.gz" for t in TARGETS}
     sha = {t: get(url[t] + ".sha256").split()[0] for t in TARGETS}
+    # Releases before the Commons Clause change stay plain MIT; read the tag's own LICENSE.
+    lic_text = get(f"https://raw.githubusercontent.com/{OWNER}/{tool}/{tag}/LICENSE")
+    license_line = "license :cannot_represent" if "Commons Clause" in lic_text else 'license "MIT"'
     assert all(len(s) == 64 and int(s, 16) >= 0 for s in sha.values()), sha
     arm, intel, linux = TARGETS
     cls = "".join(p.capitalize() for p in tool.split("-"))
@@ -35,7 +38,7 @@ for tool, desc in TOOLS.items():
   desc "{desc}"
   homepage "https://github.com/{OWNER}/{tool}"
   version "{tag.removeprefix("v")}"
-  license "MIT"
+  {license_line}
 
   on_macos do
     on_arm do

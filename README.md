@@ -15,3 +15,7 @@ brew install abdelrahmanwesamgad/tap/agentaudit
 | [is-claude-nerfed](https://github.com/abdelrahmanwesamgad/is-claude-nerfed) | Compare your last week of Claude Code sessions with the month before |
 
 `brew upgrade` brings new versions. The formulas are written by [update.py](update.py) from each tool's latest release, with the checksums published there, once a day.
+
+## License
+
+These tools and this tap are free to use, change and share, but not to sell. The code is public. The exact terms are the MIT License plus the Commons Clause, in each tool's LICENSE file and in [LICENSE](LICENSE) here. Versions up to this tap's commit fcc59c6 were under the plain MIT License and stay that way. Homebrew shows the licence as `:cannot_represent` because the Commons Clause has no SPDX identifier.
