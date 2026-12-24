@@ -1,24 +1,24 @@
 class IsClaudeNerfed < Formula
   desc "Compare your last week of Claude Code sessions with the month before"
   homepage "https://github.com/abdelrahmanwesamgad/is-claude-nerfed"
-  version "0.1.6"
+  version "0.1.7"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/abdelrahmanwesamgad/is-claude-nerfed/releases/download/v0.1.6/is-claude-nerfed-aarch64-apple-darwin.tar.gz"
-      sha256 "36d0d34e0905ae0fc554008a503a99c2ff86cd96ce59653c72fccdaa5983244c"
+      url "https://github.com/abdelrahmanwesamgad/is-claude-nerfed/releases/download/v0.1.7/is-claude-nerfed-aarch64-apple-darwin.tar.gz"
+      sha256 "a2811f1e4cc9f9578ac349d645a348d070c0f43bf318bfe97d6e746907c0b2df"
     end
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/is-claude-nerfed/releases/download/v0.1.6/is-claude-nerfed-x86_64-apple-darwin.tar.gz"
-      sha256 "eb3a62455c02fe45e69245a9bbf25517e4f59a960635541b793a37c2b054618c"
+      url "https://github.com/abdelrahmanwesamgad/is-claude-nerfed/releases/download/v0.1.7/is-claude-nerfed-x86_64-apple-darwin.tar.gz"
+      sha256 "1471b51511c0db9ff920d6f257e6364a2b7ebca1c453fba40f7e158fc449b578"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/abdelrahmanwesamgad/is-claude-nerfed/releases/download/v0.1.6/is-claude-nerfed-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5f70bca77f01d0e7ec0810e7dbb1690a20b447e00e6eb378b769799be8da626f"
+      url "https://github.com/abdelrahmanwesamgad/is-claude-nerfed/releases/download/v0.1.7/is-claude-nerfed-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "617d80c0a0407865dfc27c6571f2aea62d5abe0238bd061dce7351c58056506a"
     end
     depends_on arch: :x86_64
   end
